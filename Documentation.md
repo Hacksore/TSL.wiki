@@ -6,5 +6,5 @@
 	end)
 
 #Util
-###util.getOwnID(Number serverID)
+###util.getOwnID(Number optionalServerID)
 	local myID = util.getOwnID()
