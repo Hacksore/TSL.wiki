@@ -13,8 +13,10 @@
 # Events
 
 ####TSL:onClientDisconnected (Number serverID, Number clientData)
-	function TSL:onClientDisconnected(sid, clientData)
+```lua
+function TSL:onClientDisconnected(sid, clientData)
 
-		print("Disconnected: " .. clientData.username)
+	print("Disconnected: " .. clientData.username)
 
-	end
+end
+```
