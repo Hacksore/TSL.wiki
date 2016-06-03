@@ -12,5 +12,9 @@
 
 # Events
 
-####api:onClientDisconnected (Number serverID, Number clientID)
-	local myID = util.getOwnID()
+####TSL:onClientDisconnected (Number serverID, Number clientData)
+	function TSL:onClientDisconnected(sid, clientData)
+
+		print("Disconnected: " .. clientData.username)
+
+	end
