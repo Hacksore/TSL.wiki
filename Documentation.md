@@ -6,11 +6,11 @@
 	end)
 
 #Util
-###util.getOwnID(Number optionalServerID)
+####util.getOwnID (Number optionalServerID)
 	local myID = util.getOwnID()
 
 
 # Events
 
-###api:onClientDisconnected(Number serverID, Number clientID)
+####api:onClientDisconnected (Number serverID, Number clientID)
 	local myID = util.getOwnID()
