@@ -1,14 +1,17 @@
 # Commands
 ###command.add(String name, Function callback)
-	command.add("test", function()
+```lua
+command.add("test", function()
 
 
-	end)
+end)
+```
 
 #Util
 ####util.getOwnID (Number optionalServerID)
-	local myID = util.getOwnID()
-
+```lua
+local myID = util.getOwnID()
+```
 
 # Events
 
