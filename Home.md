@@ -1,1 +1,3 @@
-Welcome to the TSL wiki!
+ - [[Commands]]
+ - [[Util]]
+ - [[Hooks]]
