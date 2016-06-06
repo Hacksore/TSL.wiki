@@ -8,16 +8,16 @@ end)
 ```
 
 #Util
-####util.getOwnID (Number optionalServerID)
+####util.getOwnID(Number optionalServerID)
 ```lua
 local myID = util.getOwnID()
 ```
 
-# Events
+# Hooks
 
-####TSL:onClientDisconnected (Number serverID, Number clientData)
+####hook.add("ClientDisconnected", String uniqueIdentifier function(Number serverID, Number clientData)
 ```lua
-function TSL:onClientDisconnected(sid, clientData)
+hook.add("ClientDisconnected", String uniqueIdentifier function(serverID, clientData
 
 	print("Disconnected: " .. clientData.username)
 
