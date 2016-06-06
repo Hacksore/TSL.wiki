@@ -1,4 +1,7 @@
-##### hook.add("ClientDisconnected", String uniqueIdentifier function(Number serverID, Number clientData)
+Hooks allow you to add a function callback on a certain event
+
+```luahook.add("ClientDisconnected", String uniqueIdentifier function(Number serverID, Number clientData)```
+
 ```lua
 hook.add("ClientDisconnected", "clientDisconnect", function(serverID, clientData
 
