@@ -15,9 +15,9 @@ local myID = util.getOwnID()
 
 # Hooks
 
-####hook.add("ClientDisconnected", String uniqueIdentifier function(Number serverID, Number clientData)
+#####hook.add("ClientDisconnected", String uniqueIdentifier function(Number serverID, Number clientData)
 ```lua
-hook.add("ClientDisconnected", String uniqueIdentifier function(serverID, clientData
+hook.add("ClientDisconnected", "clientDisconnect, function(serverID, clientData
 
 	print("Disconnected: " .. clientData.username)
 
