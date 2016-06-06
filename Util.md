@@ -1,4 +1,4 @@
-##### util.getOwnID(Number optionalServerID)
+##### util.getOwnID(optionalServerID)
 ```lua
 local myID = util.getOwnID()
 ```
