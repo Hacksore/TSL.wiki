@@ -1,3 +1,7 @@
+ - [[Commands]]
+ - [[Util]]
+ - [[Hooks]]
+
 # Commands
 ##### command.add(String name, Function callback)
 ```lua
